@@ -1,0 +1,7 @@
+﻿product_id,product_name,category,unit_price
+P001,Laptop,Electronics,65000
+P002,Smartphone,Electronics,30000
+P003,Office Chair,Furniture,8500
+P004,Desk,Furniture,12000
+P005,Headphones,Accessories,2500
+P006,Monitor,Electronics,-500

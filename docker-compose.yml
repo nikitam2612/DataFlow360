@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: dataflow360-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dataflow
+      POSTGRES_PASSWORD: dataflow_dev_password
+      POSTGRES_DB: dataflow360
+    ports:
+      - "55432:5432"
+    volumes:
+      - dataflow360_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  dataflow360_postgres_data:

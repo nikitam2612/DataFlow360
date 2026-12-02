@@ -1,0 +1,11 @@
+﻿customer_id,customer_name,email,city,country
+C001,Aarav Sharma,aarav@example.com,Pune,India
+C002,Priya Patel,priya@example.com,Mumbai,India
+C003,Rohan Mehta,rohan@example.com,Bangalore,India
+C004,Ananya Desai,ananya@example.com,Delhi,India
+C005,Kabir Shah,kabir@example.com,Hyderabad,India
+C006,Neha Joshi,neha@example.com,Chennai,India
+C007,Vikram Rao,vikram@example.com,Pune,India
+C008,Sana Khan,,Mumbai,India
+C009,Arjun Verma,arjun@example.com,Jaipur,India
+C002,Priya Patel,priya@example.com,Mumbai,India

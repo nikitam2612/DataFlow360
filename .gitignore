@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+
+# Logs
+logs/
+*.log
+
+# Generated data
+data/processed/*
+data/warehouse/*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep sample data quality reports in Git
+!data/processed/reports/
+!data/processed/reports/*.json
+
+# Keep sample data quality reports in Git
+!data/processed/reports/
+!data/processed/reports/*.json

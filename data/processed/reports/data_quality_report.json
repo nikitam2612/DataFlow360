@@ -1,0 +1,26 @@
+{
+    "pipeline": "DataFlow360",
+    "quality_summary": {
+        "customers": {
+            "raw_records": 10,
+            "accepted_records": 8,
+            "rejected_records": 2,
+            "duplicate_customer_ids": 1,
+            "missing_customer_emails": 1
+        },
+        "products": {
+            "raw_records": 6,
+            "accepted_records": 5,
+            "rejected_records": 1,
+            "invalid_product_prices": 1
+        },
+        "orders": {
+            "raw_records": 18,
+            "accepted_records": 10,
+            "rejected_records": 8,
+            "duplicate_order_ids": 1,
+            "invalid_quantities": 2,
+            "invalid_dates": 1
+        }
+    }
+}
